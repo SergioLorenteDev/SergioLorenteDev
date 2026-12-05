@@ -1,6 +1,6 @@
 [![sergiolorentedev](./assets/sergiolorentedev-banner.png)](https://sergiolorente.dev)
 
-👨‍💻 About Me
+<h2 align="center">👨‍💻 About Me</h2>
 
 * Frontend Developer focused on React and modern web technologies.
 * Interested in building scalable, responsive and intuitive applications.
