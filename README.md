@@ -2,10 +2,11 @@
 
 <h2 align="center">👨‍💻 About Me</h2>
 
-* Frontend Developer focused on React and modern web technologies.
+<h3 align="center">* Frontend Developer focused on React and modern web technologies.
 * Interested in building scalable, responsive and intuitive applications.
 * Experience working with Scrum, Docker and deployment workflows.
-* Always learning, experimenting and building new things.
+* Always learning, experimenting and building new things.</h3>
+
 
 
 <h2 align="center">🛠️ Tech Stack</h2>
