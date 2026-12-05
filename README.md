@@ -1,5 +1,4 @@
-[![sergiolorentedev](https://raw.githubusercontent.com/SergioLorenteDev/SergioLorenteDev/main/assets/sergiolorentedev-banner.png)](https://sergiolorente.dev)
-⸻
+[![sergiolorentedev](./assets/sergiolorentedev-banner.png)](https://sergiolorente.dev)⸻
 
 👨‍💻 About Me
 
