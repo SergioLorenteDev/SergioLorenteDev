@@ -1,14 +1,8 @@
-<p align="center">
+<div align="center">
   <a href="https://sergiolorente.dev">
-    <img src="./assets/sergiolorentedev-banner.png" alt="sergiolorentedev" width="100%">
+    <img src="https://raw.githubusercontent.com/SergioLorenteDev/SergioLorenteDev/main/assets/sergiolorentedev-banner.png" width="100%" alt="sergiolorentedev">
   </a>
-</p>
-<h3 align="center">
-  Frontend Developer | React | JavaScript
-</h3>
-<p align="center">
-  Building ideas into digital products.
-</p>
+</div>
 
 ⸻
 
