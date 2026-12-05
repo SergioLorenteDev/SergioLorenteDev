@@ -7,7 +7,6 @@
 * Experience working with Scrum, Docker and deployment workflows.
 * Always learning, experimenting and building new things.
 
-🛠️ Tech Stack
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
