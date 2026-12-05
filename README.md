@@ -1,8 +1,4 @@
-<p align="center">
-  <a href="https://sergiolorente.dev">
-    ![sergiolorentedev](./assets/sergiolorentedev-banner.png)
-  </a>
-</p>
+[![sergiolorentedev](https://raw.githubusercontent.com/SergioLorenteDev/SergioLorenteDev/main/assets/sergiolorentedev-banner.png)](https://sergiolorente.dev)
 ⸻
 
 👨‍💻 About Me
